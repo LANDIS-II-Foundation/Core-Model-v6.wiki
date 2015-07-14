@@ -1,0 +1,1 @@
+* Installation structure: Directory structure of a LANDIS-II installation
