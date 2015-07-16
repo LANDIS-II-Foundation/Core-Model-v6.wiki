@@ -9,6 +9,12 @@ The structure of the LANDIS-II installation directory is designed to allow:
        GDAL/     <-- native libraries
        vX/       <-- version X series (X.1, X.2, ..., X.Y)
  
+
+    LANDIS-II/
+       bin/      <-- scripts to run LANDIS-II
+       GDAL/     <-- native libraries
+       vX/       <-- version X series (X.1, X.2, ..., X.Y)
+
 ## LANDIS-II/bin/
 This directory contains the command scripts to run LANDIS-II. It also contains scripts to run the tool for managing LANDIS-II extensions. This is the directory that should be added to the PATH environment variable.
 
