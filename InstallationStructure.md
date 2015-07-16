@@ -4,6 +4,9 @@ The structure of the LANDIS-II installation directory is designed to allow:
 * multiple versions to be installed side-by-side on a computer.
 * multiple versions to share common files (e.g., GDAL).
 
+
+***
+
 Top-level LANDIS-II directory structure   
     LANDIS-II/
        bin/      <-- scripts to run LANDIS-II
