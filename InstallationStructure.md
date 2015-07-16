@@ -1,8 +1,8 @@
 # LANDIS-II Installation Directory
 The structure of the LANDIS-II installation directory is designed to allow:
 
-* multiple versions to be installed side-by-side on a computer.
-* multiple versions to share common files (e.g., GDAL).
+multiple versions to be installed side-by-side on a computer.
+multiple versions to share common files (e.g., GDAL).
 
     LANDIS-II/
        bin/      <-- scripts to run LANDIS-II
@@ -69,8 +69,3 @@ This directory is structured so that all the minor versions in the version X ser
              |- Landis.Extension.HelloWorld.dll
              |- Landis.Library.FooBar.dll 
              \- ...
-
-    LANDIS-II/
-       bin/      <-- scripts to run LANDIS-II
-       GDAL/     <-- native libraries
-       vX/       <-- version X series (X.1, X.2, ..., X.Y)
