@@ -1,1 +1,0 @@
-Version 6.1 (release candidate 1) -- August 2015
