@@ -2,4 +2,5 @@ First, see the [**Repository Rules**](https://sites.google.com/site/landismodel/
 
 * [Installation structure](InstallationStructure): Directory structure of a LANDIS-II installation
 * [Roadmap](RoadMap)
-* [Release History](Release History)
+* Releases
+    * [6.1](https://github.com/LANDIS-II-Foundation/Core-Model/releases/tag/v6.1) August 18, 2015
